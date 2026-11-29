@@ -8,7 +8,7 @@
   left: calc(((100% - 1140px) / 2)  + 14px);
   width: 65px;
   height: 65px;
-  top: 610px;
+  top: 626px;
   right: auto;
   padding: 4px;
 }
@@ -18,7 +18,7 @@
   width: 65px;
   height: 65px;
   left: auto;
-  top: 610px;
+  top: 626px;
   right: calc(((100% - 1140px) / 2)  + 15px);
   padding: 4px;
 }
@@ -518,7 +518,7 @@
   background-repeat: no-repeat;
   background-image: linear-gradient(to bottom, rgba(224, 229, 235, 1), rgba(224, 229, 235, 1));
   background-size: cover;
-  margin: -746px -101px 0 auto;
+  margin: -661px -101px 0 auto;
 }
 
 .u-section-1-1 .u-container-layout-12 {
@@ -556,7 +556,7 @@
   min-height: 185px;
   --bottom-right-radius: 10px;
   --bottom-left-radius: 10px;
-  margin: 473px 85px 0 auto;
+  margin: 388px 85px 0 auto;
 }
 
 .u-section-1-1 .u-container-layout-14 {
@@ -1761,7 +1761,7 @@
   background-repeat: no-repeat;
   background-image: linear-gradient(to bottom, rgba(224, 229, 235, 1), rgba(224, 229, 235, 1));
   background-size: cover;
-  margin: -214px auto 0 -100px;
+  margin: -123px auto 0 -100px;
 }
 
 .u-section-1-2 .u-container-layout-7 {
@@ -1799,7 +1799,7 @@
   min-height: 159px;
   --bottom-right-radius: 10px;
   --bottom-left-radius: 10px;
-  margin: -437px auto 0;
+  margin: -528px auto 0;
 }
 
 .u-section-1-2 .u-container-layout-9 {
@@ -2751,7 +2751,7 @@
   background-repeat: no-repeat, no-repeat;
   background-image: url('images/ScootIt2-ezgif.com-optimize.gif'), linear-gradient(to bottom, rgba(224, 229, 235, 1), rgba(224, 229, 235, 1));
   background-size: cover, cover;
-  margin: -2364px -101px 0 auto;
+  margin: -2273px -101px 0 auto;
 }
 
 .u-section-1-2 .u-container-layout-27 {
@@ -2784,7 +2784,7 @@
   font-weight: 400;
   --color-var: #ffcd35;
   --radius: 5px;
-  margin: 708px auto 0 96px;
+  margin: 617px auto 0 96px;
   padding: 0 5px 0 4px;
 }
 
@@ -4473,7 +4473,7 @@
   background-repeat: no-repeat;
   background-image: linear-gradient(to bottom, rgba(224, 229, 235, 1), rgba(224, 229, 235, 1));
   background-size: cover;
-  margin: -80px auto 0 -100px;
+  margin: 11px auto 0 -100px;
 }
 
 .u-section-1-3 .u-container-layout-6 {
@@ -4494,7 +4494,7 @@
   --bottom-right-radius: 10px;
   --bottom-left-radius: 10px;
   min-height: 160px;
-  margin: -412px auto 0 86px;
+  margin: -503px auto 0 86px;
 }
 
 .u-section-1-3 .u-container-layout-7 {
@@ -4547,7 +4547,7 @@
   background-repeat: no-repeat, no-repeat;
   background-image: url('images/ScootIt6.png'), linear-gradient(to bottom, rgba(224, 229, 235, 1), rgba(224, 229, 235, 1));
   background-size: cover, cover;
-  margin: -240px -100px 60px auto;
+  margin: -149px -100px 60px auto;
 }
 
 .u-section-1-3 .u-container-layout-8 {
