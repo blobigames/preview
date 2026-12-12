@@ -434,8 +434,8 @@ body.bwn-busy .formkit-slide-in{display:none !important}
     else setTimeout(intro, 1200);
   }
   // start after the page is built (not after every ad has loaded)
-  var go = function () { setTimeout(init, 300); }, ready = function () { if (window.blobiGridReady) window.blobiGridReady.then(go, go); else go(); };
-  if (document.readyState !== 'loading') ready(); else document.addEventListener('DOMContentLoaded', ready);
+  var runInit = function () { setTimeout(init, 300); }, whenReady = function () { if (window.blobiGridReady) window.blobiGridReady.then(runInit, runInit); else runInit(); };
+  if (document.readyState !== 'loading') whenReady(); else document.addEventListener('DOMContentLoaded', whenReady);
 })();
 </script>
 <style>
